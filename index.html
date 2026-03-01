@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Симулятор міста</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h1>City Builder</h1>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="#my-city">Моє місто</a></li>
+            <li><a href="#building">Будівництво</a></li>
+            <li><a href="#resources">Ресурси міста</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section id="my-city">
+        <h2>Моє місто</h2>
+        <div class="city-grid">
+            <div class="cell grass"></div>
+            <div class="cell road"></div>
+            <div class="cell road"></div>
+            <div class="cell grass"></div>
+            
+            <div class="cell road"></div>
+            <div class="cell building house"></div>
+            <div class="cell building shop"></div>
+            <div class="cell road"></div>
+
+            <div class="cell grass"></div>
+            <div class="cell road"></div>
+            <div class="cell building factory"></div>
+            <div class="cell grass"></div>
+
+            <div class="cell building park"></div>
+            <div class="cell road"></div>
+            <div class="cell road"></div>
+            <div class="cell grass"></div>
+        </div>
+    </section>
+
+    <section id="building">
+        <h2>Будівництво</h2>
+        <div class="build-options">
+            <div class="build-card">
+                <h3>Житловий будинок</h3>
+                <p>Вартість: 100 🪵 50 🪨</p>
+                <button>Будувати</button>
+            </div>
+            <div class="build-card">
+                <h3>Магазин</h3>
+                <p>Вартість: 200 🪵 150 🪨</p>
+                <button>Будувати</button>
+            </div>
+            <div class="build-card">
+                <h3>Фабрика</h3>
+                <p>Вартість: 500 🪵 400 🪨</p>
+                <button>Будувати</button>
+            </div>
+            <div class="build-card">
+                <h3>Парк</h3>
+                <p>Вартість: 50 🪵 10 🪨</p>
+                <button>Будувати</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="resources">
+        <h2>Ресурси міста</h2>
+        <div class="resource-stats">
+            <div class="stat">
+                <h3>💰 Бюджет</h3>
+                <p>10,000</p>
+            </div>
+            <div class="stat">
+                <h3>🪵 Дерево</h3>
+                <p>1,500</p>
+            </div>
+            <div class="stat">
+                <h3>🪨 Камінь</h3>
+                <p>800</p>
+            </div>
+            <div class="stat">
+                <h3>👷 Будівельники</h3>
+                <p>15</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <p>&copy; 2026 City Builder Simulator. Розроблено для Лабораторної №1.</p>
+        <p>Контакти: contact@citybuilder.net | +380 12 345 67 89</p>
+    </div>
+</footer>
+
+</body>
+</html>
